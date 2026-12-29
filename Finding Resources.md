@@ -73,6 +73,7 @@ TODO: importance of checking licenses, giving credit and appropriate ways to giv
 - [Texture Channel Mixer](https://assetstore.unity.com/packages/tools/utilities/texture-channel-mixer-180690) - tool for setting up mask / detail / metalic maps into RGBA channels for [URP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@16.0/manual/lit-shader.html) / [HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@16.0/manual/Mask-Map-and-Detail-Map.html) 
 - [ambientCG](https://ambientcg.com/) - free materials
 - [Poly Haven](https://polyhaven.com/) - free models, textures, and HDRI
+- [Horrd](https://horrd.com/models/) - Free CC0 props for prototyping. Check dimensions and triangle counts before downloading a GLB or editing the Blender source. Models made with AI assistance.
 - [sharetextures](https://www.sharetextures.com/) - Free PBR textures
 - [The Base Mesh](https://thebasemesh.com/) - Free greybox / low poly base meshes for Digital Sculpting, creating a High or Low poly model, Game Prototyping,  draw-overs for concepting
 - [Make Human](http://www.makehumancommunity.org/) - opensource gui-based 3D character generator
