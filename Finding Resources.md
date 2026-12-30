@@ -67,6 +67,7 @@ TODO: importance of checking licenses, giving credit and appropriate ways to giv
 - [PixelTrees](https://wubs.itch.io/pixeltrees) - pixel art tree generator.
 - ["Universal" 2D Character Generator](http://gaurav.munjal.us/Universal-LPC-Spritesheet-Character-Generator) - 2D sprite character creator, dual-licensed as GPL3 and CC-BY-SA3.
 - [Library of Congress](https://www.loc.gov/) - Public domain stock photos and high res scans of full art pieces you could use as backgrounds or ui
+- [Moodboard.art Character Board](https://moodboard.art/templates/character-moodboard) - Arrange your own character sketches alongside licensed references and check silhouette contrast in grayscale.
 
 ### 3D
 
